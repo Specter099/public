@@ -1,0 +1,14 @@
+name: Stale issues and PRs
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions: {}
+
+jobs:
+  stale:
+    uses: Specter099/.github/.github/workflows/stale.yml@main
+    permissions:
+      issues: write
+      pull-requests: write
